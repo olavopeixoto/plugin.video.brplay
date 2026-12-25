@@ -8,8 +8,6 @@ Add-on para o Kodi que reúne canais brasileiros ao vivo e vídeos sob demanda e
 > - **Este projeto não tem fins lucrativos** e não recebe nenhum financiamento.
 > - O add-on não é oficial e não tem vínculo com os serviços acessados.
 
-Este repositório é um fork do projeto original [plugin.video.brplay](https://github.com/olavopeixoto/plugin.video.brplay), criado por **Olavo Castro** ([@olavopeixoto](https://github.com/olavopeixoto)).
-
 ## Capturas de tela
 
 **Menu inicial**
@@ -35,7 +33,7 @@ Este repositório é um fork do projeto original [plugin.video.brplay](https://g
 
 Requer Kodi 20 ou superior.
 
-1. Baixe o arquivo zip em [Releases](https://github.com/marcusmuller/plugin.video.brplay/releases/latest).
+1. Baixe o arquivo zip em [Releases](https://github.com/olavopeixoto/plugin.video.brplay/releases).
 2. No Kodi, acesse **Add-ons > Instalar a partir de arquivo zip** e selecione o arquivo.
 3. Para usar o conteúdo da sua conta, abra **Configurações > Contas** no add-on e entre com o código exibido.
 
