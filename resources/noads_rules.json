@@ -1,0 +1,66 @@
+{
+    "version": 1,
+    "pluto": {
+        "ad": ["/mp4/v1/", "ad_bumper"],
+        "clip": "clip(?:/|%2F)([0-9a-f]{24})",
+        "promo_max_seconds": 90
+    },
+    "sbt": {
+        "sbt_live": "https://aovivo.maissbt.com/channel.m3u8",
+        "sbt_news": "https://sbtnews.maissbt.com/index.m3u8",
+        "sbt_show_do_milhao": "https://stream.maissbt.com/api/fast-channel/playlists/53/live-video.m3u8?level=3"
+    },
+    "record": {
+        "delivery": ["direct"]
+    },
+    "trackers": [
+        "npaw.com",
+        "youboranqs01.com",
+        "sentry.io",
+        "sentry.maissbt.com",
+        "doubleclick.net",
+        "googleadservices.com",
+        "googlesyndication.com",
+        "google-analytics.com",
+        "googletagmanager.com",
+        "adtrafficquality.google",
+        "scorecardresearch.com",
+        "chartbeat.com",
+        "chartbeat.net",
+        "hotjar.com",
+        "comscore.com",
+        "permutive.com",
+        "horizon.globo.com"
+    ],
+    "essential": [
+        "dai.google.com",
+        "stream.ads.ottera.tv",
+        "otteravision.com",
+        "pluto.tv",
+        "plutotv.net",
+        "globo.com",
+        "glbimg.com",
+        "sbt.com.br",
+        "maissbt.com",
+        "maissbt.com.br",
+        "recordplus.com",
+        "band.com.br",
+        "bandplay.com",
+        "akamaized.net",
+        "akamaihd.net",
+        "cloudfront.net",
+        "singularcdn.net.br",
+        "nxplay.com.br",
+        "logicahost.com.br",
+        "brasilstream.com.br",
+        "uol.com.br",
+        "tvcultura.com.br",
+        "tvgazeta.com.br",
+        "cnnbrasil.com.br",
+        "spalla.io",
+        "youtube.com",
+        "googlevideo.com",
+        "iptv-epg.org",
+        "githubusercontent.com"
+    ]
+}

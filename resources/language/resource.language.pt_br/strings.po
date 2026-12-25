@@ -1,0 +1,1092 @@
+# Kodi Media Center language file
+# Addon Name: BR play
+# Addon id: plugin.video.brplay
+# Addon Provider: brplayer
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.brplay\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgctxt "#31004"
+msgid "Use proxy"
+msgstr "Usar proxy"
+
+msgctxt "#31100"
+msgid "Globoplay"
+msgstr "Globoplay"
+
+msgctxt "#31109"
+msgid "Password"
+msgstr "Senha"
+
+msgctxt "#31110"
+msgid "Email / User"
+msgstr "E-mail / Usuário"
+
+msgctxt "#32001"
+msgid "Live"
+msgstr "Ao vivo"
+
+msgctxt "#32003"
+msgid "Invalid username or password"
+msgstr "Usuário ou senha inválidos"
+
+msgctxt "#32004"
+msgid "LIVE"
+msgstr "AO VIVO"
+
+msgctxt "#32005"
+msgid "Settings"
+msgstr "Configurações"
+
+msgctxt "#32010"
+msgid "Search"
+msgstr "Buscar"
+
+msgctxt "#32056"
+msgid "Clear the add-on cache?"
+msgstr "Limpar o cache do add-on?"
+
+msgctxt "#32057"
+msgid "Cache cleared"
+msgstr "Cache limpo"
+
+msgctxt "#32072"
+msgid "Refresh"
+msgstr "Atualizar"
+
+msgctxt "#33103"
+msgid "Automatic"
+msgstr "Automático"
+
+msgctxt "#33403"
+msgid "Ignore subscription check for channels"
+msgstr "Ignorar verificação de assinatura dos canais"
+
+msgctxt "#33501"
+msgid "Clear cache"
+msgstr "Limpar cache"
+
+msgctxt "#33502"
+msgid "Maintenance"
+msgstr "Manutenção"
+
+msgctxt "#34100"
+msgid "The operation could not be completed. See the Kodi log for details."
+msgstr "Não foi possível concluir a operação. Consulte o log do Kodi para obter detalhes."
+
+msgctxt "#34101"
+msgid "Video unavailable"
+msgstr "Vídeo indisponível"
+
+msgctxt "#34103"
+msgid "Protected content requires the InputStream Adaptive add-on."
+msgstr "A reprodução de conteúdo protegido exige o add-on InputStream Adaptive."
+
+msgctxt "#34107"
+msgid "Quality"
+msgstr "Qualidade"
+
+msgctxt "#34110"
+msgid "Custom latitude"
+msgstr "Latitude personalizada"
+
+msgctxt "#34111"
+msgid "Custom longitude"
+msgstr "Longitude personalizada"
+
+msgctxt "#34114"
+msgid "Enable 4K"
+msgstr "Ativar 4K"
+
+msgctxt "#34115"
+msgid "Enable HDR"
+msgstr "Ativar HDR"
+
+msgctxt "#34117"
+msgid "Use InputStream Adaptive"
+msgstr "Usar InputStream Adaptive"
+
+msgctxt "#34120"
+msgid "Prefer DASH"
+msgstr "Preferir DASH"
+
+msgctxt "#34122"
+msgid "Detailed logging"
+msgstr "Registro detalhado no log"
+
+msgctxt "#34135"
+msgid "Featured"
+msgstr "Destaques"
+
+msgctxt "#34136"
+msgid "Next page"
+msgstr "Próxima página"
+
+msgctxt "#34141"
+msgid "No results found"
+msgstr "Nenhum resultado encontrado"
+
+msgctxt "#34164"
+msgid "Brazil"
+msgstr "Brasil"
+
+msgctxt "#34165"
+msgid "United States"
+msgstr "Estados Unidos"
+
+msgctxt "#34166"
+msgid "Portugal"
+msgstr "Portugal"
+
+msgctxt "#34167"
+msgid "Europe"
+msgstr "Europa"
+
+msgctxt "#34169"
+msgid "Soap operas"
+msgstr "Noveleiros"
+
+msgctxt "#34173"
+msgid "Globo API domain"
+msgstr "Domínio da API da Globo"
+
+msgctxt "#35002"
+msgid "Defines how the add-on signs in to Globoplay."
+msgstr "Define como o add-on acessa a conta Globo."
+
+msgctxt "#35003"
+msgid "No account"
+msgstr "Sem conta"
+
+msgctxt "#35004"
+msgid "Code or GLBID cookie (recommended)"
+msgstr "Código ou cookie GLBID (recomendado)"
+
+msgctxt "#35005"
+msgid "Email and password (legacy)"
+msgstr "E-mail e senha (legado)"
+
+msgctxt "#35006"
+msgid "GLBID token"
+msgstr "Token GLBID"
+
+msgctxt "#35007"
+msgid "Value of the GLBID cookie from globoplay.globo.com."
+msgstr "Valor do cookie GLBID de globoplay.globo.com."
+
+msgctxt "#35009"
+msgid "Sync playback position with Globoplay (experimental)"
+msgstr "Sincronizar posição de reprodução com o Globoplay (experimental)"
+
+msgctxt "#35013"
+msgid "Invalid or expired GLBID token"
+msgstr "Token GLBID inválido ou expirado"
+
+msgctxt "#35015"
+msgid "Account status"
+msgstr "Status da conta"
+
+msgctxt "#35016"
+msgid "Categories"
+msgstr "Categorias"
+
+msgctxt "#35017"
+msgid "Canais Globo"
+msgstr "Canais Globo"
+
+msgctxt "#35020"
+msgid "Video quality"
+msgstr "Qualidade de vídeo"
+
+msgctxt "#35021"
+msgid "Automatic"
+msgstr "Automática"
+
+msgctxt "#35022"
+msgid "4K"
+msgstr "4K"
+
+msgctxt "#35023"
+msgid "1080p"
+msgstr "1080p"
+
+msgctxt "#35024"
+msgid "720p"
+msgstr "720p"
+
+msgctxt "#35025"
+msgid "480p"
+msgstr "480p"
+
+msgctxt "#35026"
+msgid "Show program times in the channel list"
+msgstr "Exibir horário do programa na lista de canais"
+
+msgctxt "#35032"
+msgid "Select the cookies.txt file"
+msgstr "Selecionar o arquivo cookies.txt"
+
+msgctxt "#35051"
+msgid "Cultura Play (TV Cultura)"
+msgstr "Cultura Play (TV Cultura)"
+
+msgctxt "#35056"
+msgid "Record / Record News"
+msgstr "Record / Record News"
+
+msgctxt "#35058"
+msgid "Bandplay"
+msgstr "Bandplay"
+
+msgctxt "#35062"
+msgid "TV Gazeta SP"
+msgstr "TV Gazeta SP"
+
+msgctxt "#35064"
+msgid "CNN Brasil"
+msgstr "CNN Brasil"
+
+msgctxt "#35065"
+msgid "Live: Globo"
+msgstr "Ao vivo: Globo"
+
+msgctxt "#35066"
+msgid "Live: free-to-air channels"
+msgstr "Ao vivo: canais abertos"
+
+msgctxt "#35067"
+msgid "Separate free-to-air channels from Globo channels"
+msgstr "Separar canais abertos dos canais Globo"
+
+msgctxt "#35071"
+msgid "Proxy URL"
+msgstr "URL do proxy"
+
+msgctxt "#35072"
+msgid "+SBT"
+msgstr "+SBT"
+
+msgctxt "#35085"
+msgid "RecordPlus"
+msgstr "RecordPlus"
+
+msgctxt "#35093"
+msgid "Search +SBT"
+msgstr "Buscar no +SBT"
+
+msgctxt "#35094"
+msgid "Top 10"
+msgstr "Top 10"
+
+msgctxt "#35095"
+msgid "+SBT Kids"
+msgstr "+SBT Kids"
+
+msgctxt "#35098"
+msgid "Continue watching"
+msgstr "Continuar assistindo"
+
+msgctxt "#35099"
+msgid "My list"
+msgstr "Minha lista"
+
+msgctxt "#35201"
+msgid "Channels"
+msgstr "Canais"
+
+msgctxt "#35206"
+msgid "Band: videos"
+msgstr "Band: vídeos"
+
+msgctxt "#35208"
+msgid "Use an alternative guide for channels without a schedule"
+msgstr "Usar guia alternativo em canais sem programação"
+
+msgctxt "#35209"
+msgid "Integrate channels with Kodi TV mode"
+msgstr "Integrar canais ao modo TV do Kodi"
+
+msgctxt "#35210"
+msgid "Update channels and guide automatically"
+msgstr "Atualizar canais e guia automaticamente"
+
+msgctxt "#35211"
+msgid "Kodi TV mode"
+msgstr "Modo TV do Kodi"
+
+msgctxt "#35212"
+msgid "Pluto TV"
+msgstr "Pluto TV"
+
+msgctxt "#35213"
+msgid "Live channels"
+msgstr "Canais ao vivo"
+
+msgctxt "#35215"
+msgid "Search Pluto TV"
+msgstr "Buscar no Pluto TV"
+
+msgctxt "#35216"
+msgid "All channels"
+msgstr "Todos os canais"
+
+msgctxt "#35217"
+msgid "Season"
+msgstr "Temporada"
+
+msgctxt "#35219"
+msgid "Include Pluto TV in Kodi TV mode"
+msgstr "Incluir o Pluto TV no modo TV do Kodi"
+
+msgctxt "#35225"
+msgid "Restore all groups and channels"
+msgstr "Restaurar todos os grupos e canais"
+
+msgctxt "#35227"
+msgid "Show movies and series"
+msgstr "Exibir filmes e séries"
+
+msgctxt "#35228"
+msgid "List layout"
+msgstr "Formato da lista"
+
+msgctxt "#35229"
+msgid "Folders by group"
+msgstr "Pastas por grupo"
+
+msgctxt "#35230"
+msgid "Single list"
+msgstr "Lista única"
+
+msgctxt "#35231"
+msgid "Channel order"
+msgstr "Ordem dos canais"
+
+msgctxt "#35232"
+msgid "Alphabetical"
+msgstr "Alfabética"
+
+msgctxt "#35233"
+msgid "Pluto TV order"
+msgstr "Ordem do Pluto TV"
+
+msgctxt "#35234"
+msgid "First channel number"
+msgstr "Número do primeiro canal"
+
+msgctxt "#35235"
+msgid "Use a single channel group"
+msgstr "Usar um único grupo de canais"
+
+msgctxt "#35236"
+msgid "Accounts"
+msgstr "Contas"
+
+msgctxt "#35237"
+msgid "Channels and region"
+msgstr "Canais e região"
+
+msgctxt "#35238"
+msgid "Search Globoplay"
+msgstr "Buscar no Globoplay"
+
+msgctxt "#35239"
+msgid "Advanced"
+msgstr "Avançado"
+
+msgctxt "#35240"
+msgid "Alternative sign-in methods"
+msgstr "Métodos alternativos de acesso"
+
+msgctxt "#35241"
+msgid "Legacy options"
+msgstr "Opções legadas"
+
+msgctxt "#35243"
+msgid "Sign in with a code (QR code)"
+msgstr "Entrar com código (QR Code)"
+
+msgctxt "#35244"
+msgid "Sign out"
+msgstr "Sair da conta"
+
+msgctxt "#35245"
+msgid "Select profile"
+msgstr "Selecionar perfil"
+
+msgctxt "#35246"
+msgid "Other methods"
+msgstr "Outros métodos"
+
+msgctxt "#35247"
+msgid "Region (Globo, Record and Band)"
+msgstr "Região (Globo, Record e Band)"
+
+msgctxt "#35248"
+msgid "Select states"
+msgstr "Selecionar estados"
+
+msgctxt "#35249"
+msgid "Select stations"
+msgstr "Selecionar emissoras"
+
+msgctxt "#35250"
+msgid "Restore the default region"
+msgstr "Restaurar região padrão"
+
+msgctxt "#35251"
+msgid "Services"
+msgstr "Serviços"
+
+msgctxt "#35252"
+msgid "Globo subscription channels (sportv, Telecine and others)"
+msgstr "Canais por assinatura da Globo (sportv, Telecine e outros)"
+
+msgctxt "#35253"
+msgid "Live channel list"
+msgstr "Lista de canais ao vivo"
+
+msgctxt "#35254"
+msgid "Select channel groups"
+msgstr "Selecionar grupos de canais"
+
+msgctxt "#35255"
+msgid "Select channels by group"
+msgstr "Selecionar canais por grupo"
+
+msgctxt "#35256"
+msgid "Movies and series"
+msgstr "Filmes e séries"
+
+msgctxt "#35257"
+msgid "Pluto TV"
+msgstr "Pluto TV"
+
+msgctxt "#35258"
+msgid "Video"
+msgstr "Vídeo"
+
+msgctxt "#35259"
+msgid "History"
+msgstr "Histórico"
+
+msgctxt "#35260"
+msgid "Globoplay catalog country"
+msgstr "País do catálogo do Globoplay"
+
+msgctxt "#35261"
+msgid "Globo sign-in method"
+msgstr "Método de acesso à conta Globo"
+
+msgctxt "#35262"
+msgid "Player"
+msgstr "Reprodutor"
+
+msgctxt "#35263"
+msgid "Network"
+msgstr "Rede"
+
+msgctxt "#35264"
+msgid "Custom HLS address (.m3u8)"
+msgstr "Endereço HLS personalizado (.m3u8)"
+
+msgctxt "#35265"
+msgid "Session token"
+msgstr "Token de sessão"
+
+msgctxt "#35266"
+msgid "NoADS"
+msgstr "NoADS"
+
+msgctxt "#35267"
+msgid "Blocking"
+msgstr "Bloqueio"
+
+msgctxt "#35268"
+msgid "Blocked content"
+msgstr "Conteúdo bloqueado"
+
+msgctxt "#35269"
+msgid "Off"
+msgstr "Desativado"
+
+msgctxt "#35270"
+msgid "Additional block list"
+msgstr "Lista de bloqueio adicional"
+
+msgctxt "#35271"
+msgid "Enter the list address"
+msgstr "Informar endereço da lista"
+
+msgctxt "#35272"
+msgid "Update now"
+msgstr "Atualizar agora"
+
+msgctxt "#35273"
+msgid "Remove list"
+msgstr "Remover lista"
+
+msgctxt "#35274"
+msgid "{0} active rules"
+msgstr "{0} regras ativas"
+
+msgctxt "#35275"
+msgid "The list could not be used."
+msgstr "Não foi possível utilizar a lista."
+
+msgctxt "#35276"
+msgid "The address did not respond. Check it and try again."
+msgstr "O endereço não respondeu. Verifique-o e tente novamente."
+
+msgctxt "#35277"
+msgid "List removed"
+msgstr "Lista removida"
+
+msgctxt "#35278"
+msgid "List address (HTTPS)"
+msgstr "Endereço da lista (HTTPS)"
+
+msgctxt "#35279"
+msgid "The address must start with https://"
+msgstr "O endereço deve começar com https://"
+
+msgctxt "#35280"
+msgid "Advertisements"
+msgstr "Anúncios"
+
+msgctxt "#35281"
+msgid "Trackers"
+msgstr "Rastreadores"
+
+msgctxt "#35282"
+msgid "Advertisements and trackers"
+msgstr "Anúncios e rastreadores"
+
+msgctxt "#35283"
+msgid "HBO Max"
+msgstr "HBO Max"
+
+msgctxt "#35284"
+msgid "Limit to basic quality"
+msgstr "Limitar à qualidade básica"
+
+msgctxt "#35285"
+msgid "Search HBO Max"
+msgstr "Buscar no HBO Max"
+
+msgctxt "#35286"
+msgid "My stuff"
+msgstr "Minhas coisas"
+
+msgctxt "#35287"
+msgid "Highlights"
+msgstr "Destaques"
+
+msgctxt "#35289"
+msgid "No episodes available"
+msgstr "Nenhum episódio disponível"
+
+msgctxt "#35290"
+msgid "Channels from other countries"
+msgstr "Canais de outros países"
+
+msgctxt "#35291"
+msgid "My channels"
+msgstr "Meus canais"
+
+msgctxt "#35292"
+msgid "Add to My channels"
+msgstr "Adicionar a Meus canais"
+
+msgctxt "#35293"
+msgid "Remove from My channels"
+msgstr "Remover de Meus canais"
+
+msgctxt "#35295"
+msgid "Move to the top"
+msgstr "Mover para o início"
+
+msgctxt "#35300"
+msgid "{0}: account connected"
+msgstr "{0}: conta conectada"
+
+msgctxt "#35301"
+msgid "{0}: account disconnected"
+msgstr "{0}: conta desconectada"
+
+msgctxt "#35302"
+msgid "Sign out of {0} on this device?"
+msgstr "Sair da conta {0} neste dispositivo?"
+
+msgctxt "#35303"
+msgid "{0}: sign-in was not completed. Try again."
+msgstr "{0}: o acesso não foi concluído. Tente novamente."
+
+msgctxt "#35304"
+msgid "{0}: a code could not be obtained. Wait one minute and try again."
+msgstr "{0}: não foi possível obter um código. Aguarde um minuto e tente novamente."
+
+msgctxt "#35305"
+msgid "Sign in: {0}"
+msgstr "Entrar: {0}"
+
+msgctxt "#35306"
+msgid "1. Scan the QR code with a phone camera"
+msgstr "1. Aponte a câmera do celular para o QR Code"
+
+msgctxt "#35307"
+msgid "or go to {0}"
+msgstr "ou acesse {0}"
+
+msgctxt "#35308"
+msgid "2. Sign in to your account and enter this code:"
+msgstr "2. Entre na sua conta e informe este código:"
+
+msgctxt "#35309"
+msgid "Waiting for confirmation ({0})"
+msgstr "Aguardando confirmação ({0})"
+
+msgctxt "#35310"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "#35311"
+msgid "{0}: the service did not respond. Try again shortly."
+msgstr "{0}: o serviço não respondeu. Tente novamente em instantes."
+
+msgctxt "#35312"
+msgid "{0}: stream unavailable{1}. Try again later."
+msgstr "{0}: transmissão indisponível{1}. Tente novamente mais tarde."
+
+msgctxt "#35313"
+msgid "no response"
+msgstr "sem resposta"
+
+msgctxt "#35314"
+msgid "invalid response"
+msgstr "resposta inválida"
+
+msgctxt "#35315"
+msgid "{0}: the file has no cookies for this service"
+msgstr "{0}: o arquivo não contém cookies deste serviço"
+
+msgctxt "#35316"
+msgid "{0}: {1} cookies imported"
+msgstr "{0}: {1} cookies importados"
+
+msgctxt "#35317"
+msgid "{0}: send cookie from a phone or computer"
+msgstr "{0}: enviar cookie pelo celular ou computador"
+
+msgctxt "#35318"
+msgid "{0}: import cookies.txt"
+msgstr "{0}: importar cookies.txt"
+
+msgctxt "#35319"
+msgid "{0}: enter GLBID token"
+msgstr "{0}: informar token GLBID"
+
+msgctxt "#35320"
+msgid "{0}: the videos could not be loaded. Try again later."
+msgstr "{0}: não foi possível carregar os vídeos. Tente novamente mais tarde."
+
+msgctxt "#35321"
+msgid "{0}: the video could not be played."
+msgstr "{0}: não foi possível reproduzir o vídeo."
+
+msgctxt "#35322"
+msgid "{0}: no compatible format was found for this video."
+msgstr "{0}: nenhum formato compatível foi encontrado para este vídeo."
+
+msgctxt "#35323"
+msgid "video not found"
+msgstr "vídeo não localizado"
+
+msgctxt "#35324"
+msgid "{0}: no live broadcast in progress."
+msgstr "{0}: nenhuma transmissão ao vivo em andamento."
+
+msgctxt "#35325"
+msgid "This channel is broadcast on YouTube. Install the YouTube add-on from the official Kodi repository (Add-ons > Install from repository > Video add-ons)."
+msgstr "Este canal é transmitido pelo YouTube. Instale o add-on YouTube pelo repositório oficial do Kodi (Add-ons > Instalar do repositório > Add-ons de vídeo)."
+
+msgctxt "#35326"
+msgid "Protected content requires the Widevine module, which is not installed.\nInstall the InputStream Helper add-on from the official Kodi repository to obtain it."
+msgstr "A reprodução de conteúdo protegido exige o módulo Widevine, que não está instalado.\nInstale o add-on InputStream Helper pelo repositório oficial do Kodi para obtê-lo."
+
+msgctxt "#35327"
+msgid "{0}\nThe protection used by this content is not supported by Kodi. Watch it on the website or in the official app."
+msgstr "{0}\nA proteção deste conteúdo não é compatível com o Kodi. Assista pelo site ou aplicativo oficial."
+
+msgctxt "#35328"
+msgid "Password sign-in is no longer supported by Globo. Use Sign in with a code."
+msgstr "A Globo não oferece mais o acesso por senha. Use Entrar com código."
+
+msgctxt "#35330"
+msgid "Who is watching?"
+msgstr "Quem está assistindo?"
+
+msgctxt "#35331"
+msgid "Profile PIN"
+msgstr "PIN do perfil"
+
+msgctxt "#35332"
+msgid "{0} (PIN required)"
+msgstr "{0} (exige PIN)"
+
+msgctxt "#35333"
+msgid "No account connected.\nSign in now with a code?"
+msgstr "Nenhuma conta conectada.\nEntrar agora com um código?"
+
+msgctxt "#35334"
+msgid "Playback requires a connected account.\nSign in now with a code?"
+msgstr "A reprodução exige uma conta conectada.\nEntrar agora com um código?"
+
+msgctxt "#35335"
+msgid "The session has expired. Sign in again."
+msgstr "A sessão expirou. Entre novamente na conta."
+
+msgctxt "#35336"
+msgid "The subscription does not include this content."
+msgstr "A assinatura não inclui este conteúdo."
+
+msgctxt "#35337"
+msgid "The service refused the request.\n{0}"
+msgstr "O serviço recusou a solicitação.\n{0}"
+
+msgctxt "#35340"
+msgid "{0}: channels unavailable for this country. Try again later."
+msgstr "{0}: canais deste país indisponíveis. Tente novamente mais tarde."
+
+msgctxt "#35341"
+msgid "{0}: {1} channels in {2} groups"
+msgstr "{0}: {1} canais em {2} grupos"
+
+msgctxt "#35342"
+msgid "Select at least one group.\nTo hide Pluto TV, turn it off in Channels and region."
+msgstr "Selecione pelo menos um grupo.\nPara ocultar o Pluto TV, desative-o em Canais e região."
+
+msgctxt "#35343"
+msgid "Show all groups and channels again?"
+msgstr "Exibir novamente todos os grupos e canais?"
+
+msgctxt "#35344"
+msgid "{0} ({1} of {2})"
+msgstr "{0} ({1} de {2})"
+
+msgctxt "#35345"
+msgid "Other"
+msgstr "Outros"
+
+msgctxt "#35350"
+msgid "{0}: added to My channels"
+msgstr "{0}: adicionado a Meus canais"
+
+msgctxt "#35351"
+msgid "{0}: removed from My channels"
+msgstr "{0}: removido de Meus canais"
+
+msgctxt "#35352"
+msgid "The list exceeds the maximum size."
+msgstr "A lista excede o tamanho máximo."
+
+msgctxt "#35353"
+msgid "The list has no rules that apply to video."
+msgstr "A lista não contém regras aplicáveis a vídeo."
+
+msgctxt "#35360"
+msgid "connected until {0}"
+msgstr "conectada até {0}"
+
+msgctxt "#35361"
+msgid "connected"
+msgstr "conectada"
+
+msgctxt "#35362"
+msgid "not connected"
+msgstr "não conectada"
+
+msgctxt "#35363"
+msgid "session expired"
+msgstr "sessão expirada"
+
+msgctxt "#35364"
+msgid "no response from the service"
+msgstr "sem resposta do serviço"
+
+msgctxt "#35365"
+msgid "Account: {0}\nProfile: {1}"
+msgstr "Conta: {0}\nPerfil: {1}"
+
+msgctxt "#35366"
+msgid "none"
+msgstr "nenhum"
+
+msgctxt "#35367"
+msgid "The service did not respond. The session is still stored.\nTry again shortly."
+msgstr "O serviço não respondeu. A sessão permanece armazenada.\nTente novamente em instantes."
+
+msgctxt "#35368"
+msgid "Account: {0}.\nSign in now with a code?"
+msgstr "Conta: {0}.\nEntrar agora com um código?"
+
+msgctxt "#35369"
+msgid "The cookies were read, but the account was not connected ({0}).\nUse Sign in with a code."
+msgstr "Os cookies foram lidos, mas a conta não foi conectada ({0}).\nUse Entrar com código."
+
+msgctxt "#35370"
+msgid "{0} - Account: {1}. Use Sign in with a code."
+msgstr "{0} - Conta: {1}. Use Entrar com código."
+
+msgctxt "#35371"
+msgid "Profile {0}"
+msgstr "Perfil {0}"
+
+msgctxt "#35372"
+msgid "Kids"
+msgstr "Infantil"
+
+msgctxt "#35373"
+msgid "Adult"
+msgstr "Adulto"
+
+msgctxt "#35374"
+msgid "{0} (current)"
+msgstr "{0} (atual)"
+
+msgctxt "#35375"
+msgid "{0}: profile changed to {1}"
+msgstr "{0}: perfil alterado para {1}"
+
+msgctxt "#35376"
+msgid "Account: {0}"
+msgstr "Conta: {0}"
+
+msgctxt "#35380"
+msgid "Checks the +SBT account and shows when the session expires."
+msgstr "Verifica a conta +SBT e informa a validade da sessão."
+
+msgctxt "#35381"
+msgid "Sign in at {0} from a phone or computer. The account enables Continue watching and My list."
+msgstr "Acesse {0} pelo celular ou computador. A conta habilita Continuar assistindo e Minha lista."
+
+msgctxt "#35382"
+msgid "Selects the profile used by Continue watching and My list."
+msgstr "Seleciona o perfil usado em Continuar assistindo e Minha lista."
+
+msgctxt "#35383"
+msgid "Resumes titles started in the current profile."
+msgstr "Retoma os títulos iniciados no perfil atual."
+
+msgctxt "#35384"
+msgid "Titles saved in the current profile."
+msgstr "Títulos salvos no perfil atual."
+
+msgctxt "#35385"
+msgid "SBT live channels. No account required."
+msgstr "Canais ao vivo do SBT. Não exige conta."
+
+msgctxt "#35386"
+msgid "Searches soap operas, series, shows, movies and cartoons."
+msgstr "Pesquisa novelas, séries, programas, filmes e desenhos."
+
+msgctxt "#35387"
+msgid "The 10 most watched titles on +SBT."
+msgstr "Os 10 títulos mais assistidos no +SBT."
+
+msgctxt "#35388"
+msgid "Titles in {0}."
+msgstr "Títulos de {0}."
+
+msgctxt "#35389"
+msgid "Children's catalog and cartoons."
+msgstr "Catálogo infantil e desenhos."
+
+msgctxt "#35390"
+msgid "The 10 most watched children's titles on +SBT."
+msgstr "Os 10 títulos infantis mais assistidos no +SBT."
+
+msgctxt "#35400"
+msgid "Stations: {0}"
+msgstr "Emissoras: {0}"
+
+msgctxt "#35401"
+msgid "The latitude and longitude set in Advanced take precedence over this selection.\nClear both to use the selected stations."
+msgstr "A latitude e a longitude definidas em Avançado têm prioridade sobre esta seleção.\nApague ambas para usar as emissoras selecionadas."
+
+msgctxt "#35402"
+msgid "Select at least one station."
+msgstr "Selecione pelo menos uma emissora."
+
+msgctxt "#35403"
+msgid "Select at least one station.\nTo hide {0}, turn it off in Channels and region."
+msgstr "Selecione pelo menos uma emissora.\nPara ocultar {0}, desative o serviço em Canais e região."
+
+msgctxt "#35404"
+msgid "Select at least one state."
+msgstr "Selecione pelo menos um estado."
+
+msgctxt "#35405"
+msgid "Cities"
+msgstr "Cidades"
+
+msgctxt "#35406"
+msgid "State capitals only"
+msgstr "Somente capitais"
+
+msgctxt "#35407"
+msgid "State capitals and other cities"
+msgstr "Capitais e interior"
+
+msgctxt "#35408"
+msgid "Restore Globo São Paulo and all Record and Band stations?"
+msgstr "Restaurar a Globo de São Paulo e todas as emissoras da Record e da Band?"
+
+msgctxt "#35409"
+msgid "State capital"
+msgstr "Capital"
+
+msgctxt "#35410"
+msgid "Other city"
+msgstr "Interior"
+
+msgctxt "#35411"
+msgid "Install the PVR IPTV Simple Client add-on from the Kodi repository and try again."
+msgstr "Instale o add-on PVR IPTV Simple Client pelo repositório do Kodi e tente novamente."
+
+msgctxt "#35412"
+msgid "Creating the channel list and guide"
+msgstr "Criando a lista de canais e o guia"
+
+msgctxt "#35413"
+msgid "Configuring IPTV Simple Client"
+msgstr "Configurando o IPTV Simple Client"
+
+msgctxt "#35414"
+msgid "{0} channels available. Open TV from the Kodi home screen."
+msgstr "{0} canais disponíveis. Acesse TV no menu inicial do Kodi."
+
+msgctxt "#35415"
+msgid "The channels could not be loaded. Check the connection and try again."
+msgstr "Não foi possível carregar os canais. Verifique a conexão e tente novamente."
+
+msgctxt "#35420"
+msgid "Connect Globo account"
+msgstr "Conectar conta Globo"
+
+msgctxt "#35421"
+msgid "Scan the QR code with a phone on the same network:"
+msgstr "Aponte a câmera de um celular na mesma rede para o QR Code:"
+
+msgctxt "#35422"
+msgid "Enter the value of the GLBID cookie or upload the cookies.txt file exported from globoplay.globo.com."
+msgstr "Informe o valor do cookie GLBID ou envie o arquivo cookies.txt exportado de globoplay.globo.com."
+
+msgctxt "#35423"
+msgid "cookies.txt file (optional)"
+msgstr "Arquivo cookies.txt (opcional)"
+
+msgctxt "#35424"
+msgid "Connect"
+msgstr "Conectar"
+
+msgctxt "#35425"
+msgid "Invalid session. Scan the QR code again."
+msgstr "Sessão inválida. Aponte novamente para o QR Code."
+
+msgctxt "#35426"
+msgid "The submitted data could not be read."
+msgstr "Não foi possível ler os dados enviados."
+
+msgctxt "#35427"
+msgid "No GLBID token found in the submitted data."
+msgstr "Nenhum token GLBID encontrado nos dados enviados."
+
+msgctxt "#35428"
+msgid "Account connected. This page can be closed."
+msgstr "Conta conectada. Esta página pode ser fechada."
+
+msgctxt "#35429"
+msgid "Now: {0} ({1})"
+msgstr "Agora: {0} ({1})"
+
+msgctxt "#35430"
+msgid "Next: {0} ({1})"
+msgstr "A seguir: {0} ({1})"
+
+msgctxt "#35431"
+msgid "since {0}"
+msgstr "desde {0}"
+
+msgctxt "#35432"
+msgid "Episode {0}"
+msgstr "Episódio {0}"
+
+msgctxt "#35433"
+msgid "RecordPlus live channel."
+msgstr "Canal ao vivo do RecordPlus."
+
+msgctxt "#35450"
+msgid "Germany"
+msgstr "Alemanha"
+
+msgctxt "#35451"
+msgid "Argentina"
+msgstr "Argentina"
+
+msgctxt "#35452"
+msgid "Canada"
+msgstr "Canadá"
+
+msgctxt "#35453"
+msgid "Chile"
+msgstr "Chile"
+
+msgctxt "#35454"
+msgid "Denmark"
+msgstr "Dinamarca"
+
+msgctxt "#35455"
+msgid "Spain"
+msgstr "Espanha"
+
+msgctxt "#35456"
+msgid "France"
+msgstr "França"
+
+msgctxt "#35457"
+msgid "Italy"
+msgstr "Itália"
+
+msgctxt "#35458"
+msgid "Mexico"
+msgstr "México"
+
+msgctxt "#35459"
+msgid "Norway"
+msgstr "Noruega"
+
+msgctxt "#35460"
+msgid "United Kingdom"
+msgstr "Reino Unido"
+
+msgctxt "#35461"
+msgid "Sweden"
+msgstr "Suécia"
+
+msgctxt "#35470"
+msgid "TV Brasil, TV Câmara and other channels"
+msgstr "TV Brasil, TV Câmara e outros canais"
+
+msgctxt "#35471"
+msgid "Radios"
+msgstr "Rádios"
+
+msgctxt "#35472"
+msgid "Include radios in the Radio section of Kodi"
+msgstr "Incluir as rádios na seção Rádio do Kodi"

@@ -1,31 +1,15 @@
-# -*- coding: utf-8 -*-
 
 import sys
-from resources.lib import main
-from resources.lib.modules import control
-import urlparse
-import buggalo
+from urllib.parse import parse_qsl
 
+from resources.lib import main
+from resources.lib.core import kodi
 
 if __name__ == '__main__':
     try:
-        control.log('%s %s | Starting...' % (control.addonInfo('name'), control.addonInfo('version')))
-
-        buggalo.EMAIL_CONFIG = {
-                "recipient": 'brplayissues@gmail.com',
-                "sender": "BRplay <brplayissues@gmail.com>",
-                "server": 'smtp.googlemail.com',
-                "method": 'ssl',
-                "user": 'brplayissues@gmail.com',
-                "pass": "yourpasswordforbuggalo_account"
-            }
-
-        argv = dict(urlparse.parse_qsl(sys.argv[2].replace('?', '')))
-
-        main.run(argv)
-
-    except Exception:
-        buggalo.onExceptionRaised()
-
-    finally:
-        control.log("Finished Processing")
+        raw_query = sys.argv[2][1:] if len(sys.argv) > 2 and sys.argv[2].startswith('?') else ''
+        params = dict(parse_qsl(raw_query, keep_blank_values=False))
+        main.run(params)
+    except Exception as exc:
+        kodi.log_exception(exc)
+        kodi.notify(kodi.lang(34100), icon='ERROR', time_ms=6000)

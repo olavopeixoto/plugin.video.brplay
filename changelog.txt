@@ -1,0 +1,71 @@
+3.0.34
+- Novos canais: TV Brasil, TV Brasil Internacional, TV Câmara, TVE RS, TV Meio Norte, DiaTV, ge tv, TV Pai Eterno, TV Aparecida e TV Novo Tempo
+- Novas emissoras do Piauí: SBT Piauí, SBT Picos, TV Antena 10 (Record) e Band Piauí
+- Inclusão de 98 rádios, integradas à seção Rádio do Kodi pelo modo TV
+- Globoplay: transmissões de eventos exibidas enquanto estão no ar
+- CNN Brasil: sinal obtido somente do canal oficial no YouTube
+- YouTube: vídeos gravados ou agendados deixam de ser abertos como transmissão ao vivo
+
+3.0.33
+- Pluto TV: canais de outros países ativados individualmente nas configurações, todos desativados por padrão
+- HBO Max: removida a opção de 720p; o serviço não libera essa resolução para dispositivos sem Widevine L1
+- Textos, mensagens e configurações revisados, com tradução completa em português e inglês
+- Log: mensagens padronizadas, níveis de severidade revisados e ocultação de credenciais e endereços assinados
+- Correção da mensagem de erro geral, que era exibida em branco
+- Pluto TV: reabertura automática também quando o canal é encerrado antes do início da imagem
+- Band: o sinal alternativo deixa de depender do texto da mensagem de erro
+- Remoção de código e imagens sem uso
+
+3.0.32
+- Inclusão de Meus canais, com canais ao vivo de qualquer emissora
+- Pluto TV: canais de 13 outros países, desativados por padrão
+- HBO Max: opção experimental de 720p
+
+3.0.31
+- Inclusão do HBO Max, desativado por padrão: acesso por código, perfis, seções, séries, filmes, busca e Minhas coisas
+
+3.0.30
+- NoADS: SBT, SBT News e Show do Milhão iniciam sem os anúncios de abertura
+- NoADS: Record News e Record do Rio, Minas, Bahia e Brasília sem os anúncios inseridos pela internet
+- Correção da reprodução da Record São Paulo
+
+3.0.29
+- Pluto TV: continuidade dos canais ao vivo durante os intervalos comerciais
+- Inclusão do NoADS, desativado por padrão, para filmes e séries do Pluto TV e rastreadores
+- NoADS: suporte a uma lista de bloqueio adicional
+
+3.0.28
+- Configurações reorganizadas por assunto
+- Região única para Globo, Record e Band
+- Busca unificada no Globoplay, +SBT e Pluto TV
+- Correção da busca do +SBT
+
+3.0.27
+- Record e Band: seleção por estado ou por emissora
+
+3.0.26
+- Documentação de uso e configuração
+
+3.0.25
+- Pluto TV: configurações próprias, com seleção de grupos e canais, formato da lista, ordem e modo TV
+
+3.0.24
+- Globo: ajuste do nome do dispositivo na confirmação do código
+
+3.0.23
+- Globo: acesso por código
+- QR Code no acesso às contas Globo e +SBT
+
+3.0.22
+- +SBT: acesso por código, renovação automática da sessão e canais ao vivo no menu do serviço
+
+3.0.21
+- Inclusão do Pluto TV: canais ao vivo com programação, filmes, séries, busca e modo TV
+
+3.0.0
+- Reestruturação do add-on com foco em Globoplay e Canais Globo
+- Novos serviços de reprodução e catálogo do Globoplay
+- Acesso sem conta, por cookie GLBID ou por e-mail e senha
+- Endereços curtos, compatíveis com o IPTV Simple Client
+- Compatibilidade com Kodi 20 ou superior e Python 3.12
+- Cache em SQLite com dados em JSON
