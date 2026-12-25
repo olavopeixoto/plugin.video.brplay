@@ -1,85 +1,42 @@
-﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-	<addon id="plugin.video.brplay" version="1.0.24" name="BR play" provider-name="brplayer">
-	<requires>
-		<import addon="xbmc.python" version="2.1.0" />
-		<import addon="script.module.requests" version="0.13.2"/>§
-		<import addon="script.module.buggalo" version="1.1.6"/>
-		<import addon="script.module.pytz" version="2014.2"/>
-<!--		<import addon="script.module.pil" version="5.1.0"/>-->
-	</requires>
-	<extension point="xbmc.python.pluginsource" library="addon.py">
-		<provides>video</provides>
-	</extension>
-	<extension point="xbmc.addon.metadata">
-		<summary lang="en_GB">Brazilian video streaming services for subscribers</summary>
-		<summary lang="pt_BR">Serviços brasileiros de streaming de video para assinantes</summary>
-		<description lang="en_GB">Globoplay, Canais Globo, Telecine, Oi Play, Now Online, TNT Play, Pluto TV and premium channels on Kodi</description>
-		<description lang="pt_BR">Globoplay, Canais Globo, Telecine, Oi Play, Now Online, TNT Play, Pluto TV entre outros serviços no Kodi</description>
-		<disclaimer lang="en_GB">Some parts of this addon may not be legal in your country of residence - please check with your local laws before installing.</disclaimer>
-		<disclaimer lang="pt_BR">Partes deste addon podem não ser legais no seu país de residência, por favor verifique as leis locais antes de instalar.</disclaimer>
-		<platform>all</platform>
-		<license>GPL3</license>
-		<source>https://github.com/olavopeixoto/plugin.video.brplay</source>
-		<assets>
-			<icon>icon.png</icon>
-			<fanart>fanart.jpg</fanart>
-			<clearlogo>clearlogo.png</clearlogo>
-			<banner>banner.jpg</banner>
-			<screenshot>resources/screenshots/screenshot-01.jpg</screenshot>
-			<screenshot>resources/screenshots/screenshot-02.jpg</screenshot>
-			<screenshot>resources/screenshots/screenshot-03.jpg</screenshot>
-		</assets>
-		<news>
-1.0.24
-- Fix Globoplay EPG crashing when title object is empty
-- Fix login retry when token expired (globoplay changed the status code from 500 to 498)
-- Fix SBT playback
-1.0.23
-- Fix Globoplay excerpts nos showing
-1.0.22
-- Individual Globo login service id for Canais Globo and Globoplay
-- Code bug fixes
-1.0.21
-- Fix version number
-- Restored adult filter setting
-1.0.2
-- Changed Globoplay/Canais Globo authentication method
-- Option to choose the desired Globoplay/Canais Globo CDN
-- Fix for SBT live channel
-- Changed cache implementation to use double checked locking (should speed things up)
-1.0.14
-- Support for live channels without epg (BBB)
-- Fixed duplicated Premiere Vod Channel
-- Restored live thumbnails for Canais Globo
-- Updated Canais Globo (Globosat) broadcast epg api and player to support geofenced channels
-1.0.13
-- Fix SBT live channel
-- Fix Canais Globo live DRM issue
-1.0.12
-- Removed python locale dependency to avoid translations issues
-1.0.11
-- Implemented video excerpts for Globoplay
-- Fix Globo affiliated without epg were being hidden
-1.0.10
-- Fix Telecine Play Oi Login
-1.0.9
-- Implemented Pluto TV Live and VOD
-- TNT search
-1.0.8
-- Huge performance gain when rendering items using Kodi >17 (ListItem offscreen)
-- Workaround to fix Dash playback from Globoplay and Canais Globo that was not working using only inputstream.adaptive
-- Implemented SBT live channel
-- Better support (using the new internal proxy server) for TNT Play streams
-1.0.7
-- Support for Globoplay mais canais ao vivo
-1.0.6
-- Fix globoplay navigation issues for some content types
-1.0.5
-- Fix live channels player issues
-- Implemented optional channel authorization check to allow hide channels not playable
-- Changes to live channels display information
-1.0.4
-- Implemented Now Online search
-        </news>
-	</extension>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.brplay" version="3.0.34" name="BR play" provider-name="brplayer">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1"/>
+        <import addon="script.module.requests" version="2.25.0"/>
+        <import addon="inputstream.adaptive" version="20.0.0"/>
+        <import addon="script.module.inputstreamhelper" version="0.5.0"/>
+        <import addon="plugin.video.youtube" version="6.8.0"/>
+        <import addon="pvr.iptvsimple" version="20.0.0" optional="true"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="addon.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Brazilian live TV and on-demand video</summary>
+        <summary lang="pt_BR">TV brasileira ao vivo e vídeo sob demanda</summary>
+        <description lang="en_GB">BR play provides access to live channels and on-demand content from Globoplay, +SBT, Record, Band, TV Cultura, TV Gazeta, CNN Brasil, TV Brasil, TV Câmara, radios, Pluto TV and HBO Max. Features include station selection by region, a program guide, integration with Kodi TV mode and unified search. Subscription content requires an account with an active plan for the corresponding service.</description>
+        <description lang="pt_BR">O BR play reúne canais ao vivo e conteúdo sob demanda de Globoplay, +SBT, Record, Band, TV Cultura, TV Gazeta, CNN Brasil, TV Brasil, TV Câmara, rádios, Pluto TV e HBO Max. Oferece seleção de emissoras por região, guia de programação, integração com o modo TV do Kodi e busca unificada. O conteúdo por assinatura exige uma conta com plano ativo no serviço correspondente.</description>
+        <disclaimer lang="en_GB">Unofficial add-on, not affiliated with or endorsed by the services it accesses. Names and logos belong to their respective owners. Availability depends on each service and on the laws of the country of use.</disclaimer>
+        <disclaimer lang="pt_BR">Add-on não oficial, sem vínculo com os serviços acessados nem endosso deles. Nomes e logotipos pertencem aos respectivos titulares. A disponibilidade depende de cada serviço e da legislação do país de uso.</disclaimer>
+        <language>pt</language>
+        <platform>all</platform>
+        <license>GPL-3.0-only</license>
+        <source>https://github.com/olavopeixoto/plugin.video.brplay</source>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+            <clearlogo>clearlogo.png</clearlogo>
+            <banner>banner.jpg</banner>
+        </assets>
+        <news>3.0.34
+- Novos canais: TV Brasil, TV Brasil Internacional, TV Câmara, TVE RS, TV Meio Norte, DiaTV, ge tv, TV Pai Eterno, TV Aparecida e TV Novo Tempo
+- Novas emissoras do Piauí: SBT Piauí, SBT Picos, TV Antena 10 (Record) e Band Piauí
+- Inclusão de 98 rádios, integradas à seção Rádio do Kodi pelo modo TV
+- Globoplay: transmissões de eventos exibidas enquanto estão no ar
+- CNN Brasil: sinal obtido somente do canal oficial no YouTube
+- YouTube: vídeos gravados ou agendados deixam de ser abertos como transmissão ao vivo
+
+O histórico completo está em changelog.txt.</news>
+    </extension>
 </addon>

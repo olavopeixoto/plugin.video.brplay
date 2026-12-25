@@ -1,184 +1,815 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<settings>
-	<!-- 32346 = Accounts -->
-	<category label="32346">
-
-		<setting type="lsep" label="Canais Globo"/>
-		<setting id="globosat_available" type="bool" label="34108" default="false" />
-		<setting id="use_globoplay_credentials_for_globosat" type="bool" label="34109" default="true" visible="eq(-1,true)" subsetting="true" />
-		<setting id="globosat_username" type="text" label="31110" default="" visible="eq(-2,true)+eq(-1,false)" subsetting="true" />
-		<setting id="globosat_password" type="text" option="hidden" label="31109" default="" visible="eq(-3,true)+eq(-2,false)" subsetting="true" />
-		<setting id="globosat_geofence" type="select" label="31209" lvalues="31208|31112|31113|31114|31115|31117|31118|31119|31120|31121|31122|31123|31124|31125|31126|31127|31128|31129|31130|31131|31132|31133|31134|31135|31136|31137|31138|31139" default="0" visible="eq(-4,true)" subsetting="true" />
-		<setting id="globosat_ignore_channel_authorization" type="bool" label="33403" default="true" visible="eq(-5,true)" subsetting="true" />
-		<setting id="globosat_cdn" type="select" label="CDN" values="Auto|Globo|Akamai|Verizon" default="Auto" visible="eq(-6,true)" subsetting="true" />
-		<!-- 33401 = Show Adult Content -->
-		<setting id="show_adult" type="bool" label="33401" default="true" visible="eq(-7,true)" subsetting="true" />
-		<setting id="globosat_credentials" type="text"  default="" visible="false" />
-
-		<!-- 31100 = Globo Play -->
-		<!-- 31110 = User -->
-		<!-- 31109 = Password -->
-
-		<!-- 31111 = Affiliate -->
-		<!-- 31116 = All -->
-		<!-- 33103 = Auto -->
-		<!-- 34112 = Custom -->
-		<!-- 31112 = Rio de Janeiro -->
-		<!-- 31113 = Sao Paulo -->
-		<!-- 31114 = Brasilia -->
-		<!-- 31115 = Belo Horizonte -->
-		<!-- 31117 = Recife -->
-		<!-- 31118 = Salvador -->
-		<!-- 31119 = Fortaleza -->
-		<!-- 31120 = Aracaju -->
-		<!-- 31121 = Maceio -->
-		<!-- 31122 = Cuiaba -->
-		<!-- 31123 = Porto Alegre -->
-		<!-- 31124 = Florianopolis -->
-		<!-- 31125 = Curitiba -->
-		<!-- 31126 = Vitoria -->
-		<!-- 31127 = Goiania -->
-		<!-- 31128 = Campo Grande -->
-		<!-- 31129 = Manaus -->
-		<!-- 31130 = Belem -->
-		<!-- 31131 = Macapa -->
-		<!-- 31132 = Palmas -->
-		<!-- 31133 = Rio Branco -->
-		<!-- 31134 = Teresina -->
-		<!-- 31135 = Sao Luis -->
-		<!-- 31136 = Joao Pessoa -->
-		<!-- 31137 = Natal -->
-		<!-- 31138 = Boa Vista -->
-		<!-- 31139 = Porto Velho -->
-		<setting type="lsep" label="Globo Play"/>
-
-		<setting id="globoplay_available" type="bool" label="31101" default="false" />
-		<setting id="globoplay_username" type="text" label="31110" default="" visible="eq(-1,true)" enable="eq(-1,true)" subsetting="true" />
-		<setting id="globoplay_password" type="text" option="hidden" label="31109" visible="eq(-2,true)" enable="!eq(-1,)" default="" subsetting="true" />
-		<setting id="show_globo_international" type="bool" label="31108" default="false" visible="eq(-3,true)" subsetting="true" />
-		<!--<setting id="globo_affiliate" type="enum" label="31111" lvalues="31116|31112|31113|31114|31115|31117|31118|31119|31120|31121|31122|31123|31124|31125|31126|31127|31128|31129|31130|31131|31132|31133|31134|31135|31136|31137" default="1" />-->
-		<!-- Internacional, Rio de Janeiro|Sao Paulo|Brasilia|Belo Horizonte|Recife|Manaus|Rio Branco|Boa Vista|Porto Velho|Macapa|Goiania|Belem|Salvador|Florianopolis|Sao Luis|Vitoria -->
-		<setting id="globo_affiliate" type="select" label="31111" lvalues="31116|34112|33103|31112|31113|31114|31115|31117|31129|31133|31138|31139|31131|31127|31130|31118|31124|31135|31126|31119|31123|31137|31125" default="1" visible="eq(-4,true)" subsetting="true" />
-		<setting id="use_custom_affiliate" type="bool" label="31211" default="false" visible="eq(-1,0)+eq(-5,true)" subsetting="true" />
-		<setting id="custom_affiliate_latitude" type="text" label="34110" default="" visible="lt(-2,2)+eq(-6,true)" enable="eq(-2,1)|eq(-1,true)" subsetting="true" />
-		<setting id="custom_affiliate_longitude" type="text" label="34111" default="" visible="lt(-3,2)+eq(-7,true)" enable="eq(-3,1)|eq(-2,true)" subsetting="true" />
-		<setting id="globoplay_ignore_channel_authorization" type="bool" label="33403" default="true" visible="eq(-8,true)" subsetting="true" />
-		<setting id="globoplay_enable_mais_canais" type="bool" label="34147" default="true" visible="eq(-1,true)+eq(-9,true)+eq(-19,false)" subsetting="true" />
-		<setting id="globo_cdn" type="select" label="CDN" values="Auto|Globo|Akamai|Verizon" default="Auto" visible="eq(-10,true)" subsetting="true" />
-		<setting id="globoplay_credentials" type="text"  default="" visible="false" />
-		<setting id="globoplay_user_data" type="text"  default="" visible="false" />
-		<setting id="globoplay_instance_id" type="text"  default="" visible="false" />
-
-		<setting type="sep" />
-
-		<setting type="lsep" label="Oi Play"/>
-		<setting id="oiplay_available" type="bool" label="34113" default="false" />
-		<setting id="oiplay_account" type="text" label="31110" default="" visible="eq(-1,true)" enable="eq(-1,true)" subsetting="true" />
-		<setting id="oiplay_password" type="text" option="hidden" label="31109" enable="!eq(-1,)" default="" visible="eq(-2,true)" subsetting="true" />
-		<setting id="oiplay_default_profile" type="text" label="34139"  default="" visible="eq(-3,true)" enable="false" subsetting="true" />
-		<setting id="oiplay_access_token_response" type="text"  default="" visible="false" />
-		<setting id="oiplay_device_id" type="text"  default="" visible="false" />
-		<setting id="oiplay_liveOTTChannelMap" type="text"  default="" visible="false" />
-
-		<setting type="sep" />
-
-		<setting type="lsep" label="TNT Play"/>
-		<setting id="tntplay_available" type="bool" label="34123" default="false" />
-		<setting id="tntplay_account" type="text" label="31110" default="" visible="eq(-1,true)" enable="eq(-1,true)" subsetting="true" />
-		<setting id="tntplay_password" type="text" option="hidden" label="31109" default="" visible="eq(-2,true)" subsetting="true" />
-		<setting id="tntplay_provider" type="select" label="34124" default="9" values="TV Alphaville|BluTV|Vivo Banda Larga ou TV|Claro tv|TVN|Cabo Telecom|Multiplay Telecom|Sky Brasil|Algar Telecom|Oi|Claro Net Tv" visible="eq(-3,true)" subsetting="true" />
-		<setting id="tntplay_country" type="text"  default="BR" visible="false" subsetting="true" />
-		<setting id="tntplay_device_id" type="text" label="Device ID" default="" visible="eq(-5,true)" enable="false" subsetting="true" />
-		<setting id="tntplay_token" type="text"  default="" visible="false" subsetting="true" />
-
-		<setting type="sep" />
-
-		<setting type="lsep" label="Now Online"/>
-		<setting id="nowonline_available" type="bool" label="34130" default="false" />
-		<setting id="nowonline_account" type="text" label="31110" default="" visible="eq(-1,true)" enable="eq(-1,true)" subsetting="true" />
-		<setting id="nowonline_password" type="text" option="hidden" label="31109" enable="!eq(-1,)" default="" visible="eq(-2,true)" subsetting="true" />
-		<setting id="nowonline_device_id" type="text" label="Device ID" default="" visible="eq(-3,true)" enable="false" subsetting="true" />
-		<setting id="nowonline_credentials" type="text"  default="" visible="false" enable="false" subsetting="true" />
-
-		<setting type="sep" />
-
-		<setting type="lsep" label="Telecine Play"/>
-		<setting id="telecine_available" type="bool" label="34131" default="false" />
-		<setting id="telecine_account" type="text" label="31110" default="" visible="eq(-1,true)" enable="eq(-1,true)" subsetting="true" />
-		<setting id="telecine_password" type="text" option="hidden" label="31109" enable="!eq(-1,)" default="" visible="eq(-2,true)" subsetting="true" />
-		<setting id="telecine_provider" type="select" label="34124" default="Oi" values="Oi|Claro Net Tv|Sky Brasil|Vivo Banda Larga ou TV|Vivo Celular|Claro tv|Algar Telecom|Multiplay Telecom|TCM Telecom|TVN|Amigo TV|TV Alphaville|NET Angra|Cabonnet|VerTv||Conecta|Net Foz do Iguaçu|Super Cabo|Conectcor|Life|Valenet|Oopstv|Desktop|Megabit|NGT|Vero|Diatel|Tv cabo" visible="eq(-3,true)" subsetting="true" />
-		<setting id="telecine_device_id" type="text"  label="Device ID" default="" visible="eq(-4,true)" enable="false" subsetting="true" />
-		<setting id="telecine_credentials" type="text"  default="" visible="false" subsetting="true" />
-
-		<setting type="sep" />
-
-		<setting type="lsep" label="SBT"/>
-		<setting id="sbt_available" type="bool" label="34148" default="false" subsetting="true" />
-		<setting id="sbt_ignore_dst" type="bool" label="34149" default="true" visible="eq(-1,true)" subsetting="true" />
-		<setting id="sbt_token" type="text"  default="" visible="false" />
-
-		<setting type="sep" />
-
-		<setting type="lsep" label="Pluto TV"/>
-		<setting id="pluto_available" type="bool" label="34150" default="true" subsetting="true" />
-		<setting id="pluto_sid" type="text"  default="" visible="false" />
-		<setting id="pluto_did" type="text"  default="" visible="false" />
-		<setting type="sep" />
-	</category>
-
-	<category label="33001">
-		<setting id="use_proxy" type="bool" label="31004" default="false" />
-		<setting id="proxy_url" type="text" label="URL" enable="eq(-1,true)" visible="eq(-1,true)" subsetting="true" />
-		<setting type="sep" />
-
-		<!-- 33101 = Bandwidth 	-->
-		<!-- 33103 = Auto   	-->
-        <!-- 33102 = Adaptive 	-->
-		<!-- 33104 = Manual 	-->
-		<!-- 33105 = Max 		-->
-		<!-- 33106 = Medium 	-->
-		<!-- 33107 = Low 		-->
-		<!--<setting id="bandwidth" type="enum" label="33101" lvalues="33103|33102|33104|33105|33106|33107" default="0" />-->
-		<setting id="bandwidth" type="enum" label="33101" lvalues="33103|33102|33104" default="0" />
-
-		<!-- 33201 = Proxy Type -->
-		<!-- 33202 = Downloader -->
-		<!-- 33203 = Redirect  	-->
-		<setting id="proxy_type" type="enum" label="33201" lvalues="33202|33203" default="1" visible="eq(-1,1)"/>
-		<!--<setting id="average_download_speed" type="number" option="float" label="33200" range="0,999999999999" default="0" enable="false" visible="eq(-2,1)"/>-->
-
-		<setting type="lsep" label="34107"/>
-
-		<setting id="enable_4k" type="bool" label="34114" default="true" />
-		<setting id="enable_hdr" type="bool" label="34115" default="true" visible="eq(-1,true)" enable="eq(-1,true)"/>
-		<setting id="enable_4k_fanart" type="bool" label="34116" default="false" visible="false" enable="eq(-2,true)"/>
-
-		<setting type="lsep" label="34138" visible="System.HasAddon(inputstream.adaptive)"/>
-
-		<setting id="enable_inputstream_adaptive" type="bool" label="34117" default="true" visible="System.HasAddon(inputstream.adaptive)"/>
-		<setting id="prefer_smoothstreaming" type="bool" label="34118" default="false" visible="false" />
-		<setting id="prefer_playready" type="bool" label="34119" default="false" visible="false"/>
-		<setting id="prefer_dash" type="bool" label="34120" default="false" visible="System.HasAddon(inputstream.adaptive)+eq(-3,true)" />
-
-	</category>
-
-	<!-- 32310 = General -->
-	<category label="32310">
-
-		<setting type="lsep" label="Telecine Play"/>
-
-		<setting id="telecine_use_pagination" type="bool" label="33402" default="true"/>
-		<setting type="sep" />
-
-		<!-- 33501 = Clear Cache -->
-		<!-- 33502 = Addon Maintenance -->
-		<setting type="lsep" label="33502"/>
-		<setting id="clear" type="action" label="33501" action="RunPlugin(plugin://plugin.video.brplay/?action=clear)"/>
-		<setting id="clearAuth" type="action" label="33503" action="RunPlugin(plugin://plugin.video.brplay/?action=clearAuth)"/>
-		<setting type="sep" />
-
-		<setting type="lsep" label="Debug"/>
-		<setting id="enable_log" type="bool" label="34122" default="false" />
-
-	</category>
+<settings version="1">
+    <section id="plugin.video.brplay">
+        <category id="accounts" label="35236" help="">
+            <group id="globo_account" label="31100">
+                <setting id="action_globo_sign_in" type="action" label="35243" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=globo_sign_in)</data>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="action_globo_sign_out" type="action" label="35244" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=globo_sign_out)</data>
+                    <control type="button" format="action"/>
+                </setting>
+            </group>
+            <group id="sbt_account" label="35072">
+                <setting id="action_sbt_sign_in" type="action" label="35243" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=sbt_sign_in)</data>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="action_sbt_account_status" type="action" label="35015" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=sbt_account_status)</data>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="action_sbt_choose_profile" type="action" label="35245" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=sbt_choose_profile)</data>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="action_sbt_sign_out" type="action" label="35244" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=sbt_sign_out)</data>
+                    <control type="button" format="action"/>
+                </setting>
+            </group>
+            <group id="hbo_account" label="35283">
+                <setting id="action_hbo_sign_in" type="action" label="35243" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=hbo_sign_in)</data>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_hbo">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="action_hbo_choose_profile" type="action" label="35245" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=hbo_choose_profile)</data>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_hbo">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="action_hbo_sign_out" type="action" label="35244" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=hbo_sign_out)</data>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_hbo">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="button" format="action"/>
+                </setting>
+            </group>
+            <group id="other_accounts" label="35246">
+                <setting id="action_other_sign_ins" type="action" label="35240" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=other_sign_ins)</data>
+                    <control type="button" format="action"/>
+                </setting>
+            </group>
+        </category>
+        <category id="channels" label="35237" help="">
+            <group id="my_region" label="35247">
+                <setting id="action_states" type="action" label="35248" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=stations_by_state)</data>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="action_stations" type="action" label="35249" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=stations_choose)</data>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="action_stations_reset" type="action" label="35250" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=stations_reset)</data>
+                    <control type="button" format="action"/>
+                </setting>
+            </group>
+            <group id="providers" label="35251">
+                <setting id="enable_paid_channels" type="boolean" label="35252" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enable_band" type="boolean" label="35058" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enable_cnn" type="boolean" label="35064" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enable_cultura" type="boolean" label="35051" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enable_gazeta" type="boolean" label="35062" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enable_hbo" type="boolean" label="35283" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enable_pluto" type="boolean" label="35212" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enable_record" type="boolean" label="35056" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enable_sbt" type="boolean" label="35072" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enable_others" type="boolean" label="35470" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enable_radios" type="boolean" label="35471" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+            <group id="live_list" label="35253">
+                <setting id="separate_open_channels" type="boolean" label="35067" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="show_epg_time" type="boolean" label="35026" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="extra_epg" type="boolean" label="35208" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+        </category>
+        <category id="pluto" label="35212" help="">
+            <group id="pluto_channels" label="35201">
+                <setting id="action_pluto_choose_groups" type="action" label="35254" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=pluto_choose_groups)</data>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="action_pluto_choose_channels" type="action" label="35255" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=pluto_choose_channels)</data>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="action_pluto_show_all" type="action" label="35225" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=pluto_show_all)</data>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="pluto_layout" type="integer" label="35228" help="">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="35229">0</option>
+                            <option label="35230">1</option>
+                        </options>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="spinner" format="string"/>
+                </setting>
+                <setting id="pluto_order" type="integer" label="35231" help="">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="35232">0</option>
+                            <option label="35233">1</option>
+                        </options>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="spinner" format="string"/>
+                </setting>
+            </group>
+            <group id="pluto_catalog" label="35256">
+                <setting id="pluto_vod" type="boolean" label="35227" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+            <group id="pluto_countries" label="35290">
+                <setting id="pluto_country_de" type="boolean" label="35450" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_country_ar" type="boolean" label="35451" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_country_ca" type="boolean" label="35452" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_country_cl" type="boolean" label="35453" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_country_dk" type="boolean" label="35454" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_country_es" type="boolean" label="35455" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_country_us" type="boolean" label="34165" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_country_fr" type="boolean" label="35456" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_country_it" type="boolean" label="35457" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_country_mx" type="boolean" label="35458" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_country_no" type="boolean" label="35459" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_country_gb" type="boolean" label="35460" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_country_se" type="boolean" label="35461" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+        </category>
+        <category id="noads" label="35266" help="">
+            <group id="noads_block" label="35267">
+                <setting id="noads_mode" type="integer" label="35268" help="">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="35269">0</option>
+                            <option label="35280">1</option>
+                            <option label="35281">2</option>
+                            <option label="35282">3</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string"/>
+                </setting>
+                <setting id="action_noads_list" type="action" label="35270" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=noads_list)</data>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="!is" setting="noads_mode">0</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="button" format="action"/>
+                </setting>
+            </group>
+        </category>
+        <category id="tv" label="35211" help="">
+            <group id="tv_mode_group" label="35211">
+                <setting id="action_tv_setup" type="action" label="35209" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=tv_setup)</data>
+                    <control type="button" format="action">
+                        <close>true</close>
+                    </control>
+                </setting>
+                <setting id="tv_mode" type="boolean" label="35210" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+            <group id="pluto_tv" label="35257">
+                <setting id="radio_tv_mode" type="boolean" label="35472" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_radios">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_tv_mode" type="boolean" label="35219" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="pluto_tv_first_number" type="integer" label="35234" help="">
+                    <level>0</level>
+                    <default>600</default>
+                    <constraints>
+                        <minimum>1</minimum>
+                        <maximum>9000</maximum>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                                <condition operator="is" setting="pluto_tv_mode">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="edit" format="integer"/>
+                </setting>
+                <setting id="pluto_tv_single_group" type="boolean" label="35235" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_pluto">true</condition>
+                                <condition operator="is" setting="pluto_tv_mode">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+        </category>
+        <category id="playback" label="35258" help="">
+            <group id="quality" label="34107">
+                <setting id="video_quality" type="integer" label="35020" help="">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="35021">0</option>
+                            <option label="35022">1</option>
+                            <option label="35023">2</option>
+                            <option label="35024">3</option>
+                            <option label="35025">4</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string"/>
+                </setting>
+                <setting id="enable_4k" type="boolean" label="34114" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible" setting="video_quality" operator="is">0</dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enable_hdr" type="boolean" label="34115" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <or>
+                                <condition setting="video_quality" operator="is">0</condition>
+                                <condition setting="video_quality" operator="is">1</condition>
+                            </or>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+            <group id="hbo_video" label="35283">
+                <setting id="hbo_basic_quality" type="boolean" label="35284" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <dependencies>
+                        <dependency type="visible">
+                            <and>
+                                <condition operator="is" setting="enable_hbo">true</condition>
+                            </and>
+                        </dependency>
+                    </dependencies>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+            <group id="history" label="35259">
+                <setting id="save_watch_history" type="boolean" label="35009" help="">
+                    <level>1</level>
+                    <default>false</default>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+        </category>
+        <category id="advanced" label="35239" help="">
+            <group id="maintenance" label="33502">
+                <setting id="clear_cache" type="action" label="33501" help="">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.brplay/?action=clear_cache)</data>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="enable_log" type="boolean" label="34122" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+            <group id="globo_advanced" label="31100">
+                <setting id="globoplay_tenant" type="integer" label="35260" help="">
+                    <level>0</level>
+                    <default>1</default>
+                    <constraints>
+                        <options>
+                            <option label="33103">0</option>
+                            <option label="34164">1</option>
+                            <option label="34165">3</option>
+                            <option label="34166">4</option>
+                            <option label="34167">5</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string"/>
+                </setting>
+                <setting id="auth_mode" type="integer" label="35261" help="35002">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="35003">0</option>
+                            <option label="35004">1</option>
+                            <option label="35005">2</option>
+                        </options>
+                    </constraints>
+                    <control type="spinner" format="string"/>
+                </setting>
+                <setting id="globoplay_glbid" type="string" label="35006" help="35007">
+                    <level>0</level>
+                    <default/>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="auth_mode" operator="is">1</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <hidden>true</hidden>
+                    </control>
+                </setting>
+                <setting id="globoplay_username" type="string" label="31110" help="">
+                    <level>0</level>
+                    <default/>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="auth_mode" operator="is">2</dependency>
+                    </dependencies>
+                    <control type="edit" format="string"/>
+                </setting>
+                <setting id="globoplay_password" type="string" label="31109" help="">
+                    <level>0</level>
+                    <default/>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="auth_mode" operator="is">2</dependency>
+                    </dependencies>
+                    <control type="edit" format="string">
+                        <hidden>true</hidden>
+                    </control>
+                </setting>
+                <setting id="custom_affiliate_latitude" type="string" label="34110" help="">
+                    <level>2</level>
+                    <default/>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string"/>
+                </setting>
+                <setting id="custom_affiliate_longitude" type="string" label="34111" help="">
+                    <level>2</level>
+                    <default/>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <control type="edit" format="string"/>
+                </setting>
+                <setting id="ignore_channel_authorization" type="boolean" label="33403" help="">
+                    <level>1</level>
+                    <default>false</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="globo_api_domain" type="string" label="34173" help="">
+                    <level>1</level>
+                    <default>cloud-jarvis.globo.com</default>
+                    <constraints>
+                        <options>
+                            <option label="cloud-jarvis.globo.com">cloud-jarvis.globo.com</option>
+                            <option label="jarvis-aws.globo.com">jarvis-aws.globo.com</option>
+                            <option label="products-jarvis.globo.com">products-jarvis.globo.com</option>
+                            <option label="jarvis.globo.com">jarvis.globo.com</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+            </group>
+            <group id="player_advanced" label="35262">
+                <setting id="enable_inputstream_adaptive" type="boolean" label="34117" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="prefer_dash" type="boolean" label="34120" help="">
+                    <level>1</level>
+                    <default>false</default>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+            <group id="network" label="35263">
+                <setting id="use_proxy" type="boolean" label="31004" help="">
+                    <level>1</level>
+                    <default>false</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="proxy_url" type="string" label="35071" help="">
+                    <level>1</level>
+                    <default/>
+                    <constraints>
+                        <allowempty>true</allowempty>
+                    </constraints>
+                    <dependencies>
+                        <dependency type="visible" setting="use_proxy" operator="is">true</dependency>
+                    </dependencies>
+                    <control type="edit" format="string"/>
+                </setting>
+            </group>
+            <group id="own_streams" label="35264">
+                <setting id="sbt_custom_m3u8" type="string" label="35072" help="">
+                    <level>0</level>
+                    <default/>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"/>
+                </setting>
+                <setting id="band_custom_m3u8" type="string" label="35058" help="">
+                    <level>0</level>
+                    <default/>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"/>
+                </setting>
+                <setting id="record_custom_m3u8" type="string" label="35085" help="">
+                    <level>0</level>
+                    <default/>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"/>
+                </setting>
+            </group>
+            <group id="session_tokens" label="35265">
+                <setting id="sbt_token" type="string" label="35072" help="">
+                    <level>1</level>
+                    <default/>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"><hidden>true</hidden></control>
+                </setting>
+                <setting id="band_token" type="string" label="35058" help="">
+                    <level>1</level>
+                    <default/>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"><hidden>true</hidden></control>
+                </setting>
+                <setting id="record_token" type="string" label="35085" help="">
+                    <level>1</level>
+                    <default/>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="edit" format="string"><hidden>true</hidden></control>
+                </setting>
+            </group>
+            <group id="old_choices" label="35241">
+                <setting id="globo_affiliate" type="integer" label="35241" help="">
+                    <level>0</level>
+                    <default>2</default>
+                    <visible>false</visible>
+                    <control type="edit" format="integer"/>
+                </setting>
+                <setting id="enable_interior_affiliates" type="boolean" label="35241" help="">
+                    <level>0</level>
+                    <default>false</default>
+                    <visible>false</visible>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="globo_interior_affiliate" type="integer" label="35241" help="">
+                    <level>0</level>
+                    <default>0</default>
+                    <visible>false</visible>
+                    <control type="edit" format="integer"/>
+                </setting>
+                <setting id="band_region" type="integer" label="35241" help="">
+                    <level>0</level>
+                    <default>0</default>
+                    <visible>false</visible>
+                    <control type="edit" format="integer"/>
+                </setting>
+                <setting id="record_capital" type="integer" label="35241" help="">
+                    <level>0</level>
+                    <default>0</default>
+                    <visible>false</visible>
+                    <control type="edit" format="integer"/>
+                </setting>
+                <setting id="record_interior" type="integer" label="35241" help="">
+                    <level>0</level>
+                    <default>0</default>
+                    <visible>false</visible>
+                    <control type="edit" format="integer"/>
+                </setting>
+                <setting id="record_show_others" type="boolean" label="35241" help="">
+                    <level>0</level>
+                    <default>true</default>
+                    <visible>false</visible>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+        </category>
+    </section>
 </settings>

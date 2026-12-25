@@ -1,0 +1,1092 @@
+# Kodi Media Center language file
+# Addon Name: BR play
+# Addon id: plugin.video.brplay
+# Addon Provider: brplayer
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.brplay\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#31004"
+msgid "Use proxy"
+msgstr ""
+
+msgctxt "#31100"
+msgid "Globoplay"
+msgstr ""
+
+msgctxt "#31109"
+msgid "Password"
+msgstr ""
+
+msgctxt "#31110"
+msgid "Email / User"
+msgstr ""
+
+msgctxt "#32001"
+msgid "Live"
+msgstr ""
+
+msgctxt "#32003"
+msgid "Invalid username or password"
+msgstr ""
+
+msgctxt "#32004"
+msgid "LIVE"
+msgstr ""
+
+msgctxt "#32005"
+msgid "Settings"
+msgstr ""
+
+msgctxt "#32010"
+msgid "Search"
+msgstr ""
+
+msgctxt "#32056"
+msgid "Clear the add-on cache?"
+msgstr ""
+
+msgctxt "#32057"
+msgid "Cache cleared"
+msgstr ""
+
+msgctxt "#32072"
+msgid "Refresh"
+msgstr ""
+
+msgctxt "#33103"
+msgid "Automatic"
+msgstr ""
+
+msgctxt "#33403"
+msgid "Ignore subscription check for channels"
+msgstr ""
+
+msgctxt "#33501"
+msgid "Clear cache"
+msgstr ""
+
+msgctxt "#33502"
+msgid "Maintenance"
+msgstr ""
+
+msgctxt "#34100"
+msgid "The operation could not be completed. See the Kodi log for details."
+msgstr ""
+
+msgctxt "#34101"
+msgid "Video unavailable"
+msgstr ""
+
+msgctxt "#34103"
+msgid "Protected content requires the InputStream Adaptive add-on."
+msgstr ""
+
+msgctxt "#34107"
+msgid "Quality"
+msgstr ""
+
+msgctxt "#34110"
+msgid "Custom latitude"
+msgstr ""
+
+msgctxt "#34111"
+msgid "Custom longitude"
+msgstr ""
+
+msgctxt "#34114"
+msgid "Enable 4K"
+msgstr ""
+
+msgctxt "#34115"
+msgid "Enable HDR"
+msgstr ""
+
+msgctxt "#34117"
+msgid "Use InputStream Adaptive"
+msgstr ""
+
+msgctxt "#34120"
+msgid "Prefer DASH"
+msgstr ""
+
+msgctxt "#34122"
+msgid "Detailed logging"
+msgstr ""
+
+msgctxt "#34135"
+msgid "Featured"
+msgstr ""
+
+msgctxt "#34136"
+msgid "Next page"
+msgstr ""
+
+msgctxt "#34141"
+msgid "No results found"
+msgstr ""
+
+msgctxt "#34164"
+msgid "Brazil"
+msgstr ""
+
+msgctxt "#34165"
+msgid "United States"
+msgstr ""
+
+msgctxt "#34166"
+msgid "Portugal"
+msgstr ""
+
+msgctxt "#34167"
+msgid "Europe"
+msgstr ""
+
+msgctxt "#34169"
+msgid "Soap operas"
+msgstr ""
+
+msgctxt "#34173"
+msgid "Globo API domain"
+msgstr ""
+
+msgctxt "#35002"
+msgid "Defines how the add-on signs in to Globoplay."
+msgstr ""
+
+msgctxt "#35003"
+msgid "No account"
+msgstr ""
+
+msgctxt "#35004"
+msgid "Code or GLBID cookie (recommended)"
+msgstr ""
+
+msgctxt "#35005"
+msgid "Email and password (legacy)"
+msgstr ""
+
+msgctxt "#35006"
+msgid "GLBID token"
+msgstr ""
+
+msgctxt "#35007"
+msgid "Value of the GLBID cookie from globoplay.globo.com."
+msgstr ""
+
+msgctxt "#35009"
+msgid "Sync playback position with Globoplay (experimental)"
+msgstr ""
+
+msgctxt "#35013"
+msgid "Invalid or expired GLBID token"
+msgstr ""
+
+msgctxt "#35015"
+msgid "Account status"
+msgstr ""
+
+msgctxt "#35016"
+msgid "Categories"
+msgstr ""
+
+msgctxt "#35017"
+msgid "Canais Globo"
+msgstr ""
+
+msgctxt "#35020"
+msgid "Video quality"
+msgstr ""
+
+msgctxt "#35021"
+msgid "Automatic"
+msgstr ""
+
+msgctxt "#35022"
+msgid "4K"
+msgstr ""
+
+msgctxt "#35023"
+msgid "1080p"
+msgstr ""
+
+msgctxt "#35024"
+msgid "720p"
+msgstr ""
+
+msgctxt "#35025"
+msgid "480p"
+msgstr ""
+
+msgctxt "#35026"
+msgid "Show program times in the channel list"
+msgstr ""
+
+msgctxt "#35032"
+msgid "Select the cookies.txt file"
+msgstr ""
+
+msgctxt "#35051"
+msgid "Cultura Play (TV Cultura)"
+msgstr ""
+
+msgctxt "#35056"
+msgid "Record / Record News"
+msgstr ""
+
+msgctxt "#35058"
+msgid "Bandplay"
+msgstr ""
+
+msgctxt "#35062"
+msgid "TV Gazeta SP"
+msgstr ""
+
+msgctxt "#35064"
+msgid "CNN Brasil"
+msgstr ""
+
+msgctxt "#35065"
+msgid "Live: Globo"
+msgstr ""
+
+msgctxt "#35066"
+msgid "Live: free-to-air channels"
+msgstr ""
+
+msgctxt "#35067"
+msgid "Separate free-to-air channels from Globo channels"
+msgstr ""
+
+msgctxt "#35071"
+msgid "Proxy URL"
+msgstr ""
+
+msgctxt "#35072"
+msgid "+SBT"
+msgstr ""
+
+msgctxt "#35085"
+msgid "RecordPlus"
+msgstr ""
+
+msgctxt "#35093"
+msgid "Search +SBT"
+msgstr ""
+
+msgctxt "#35094"
+msgid "Top 10"
+msgstr ""
+
+msgctxt "#35095"
+msgid "+SBT Kids"
+msgstr ""
+
+msgctxt "#35098"
+msgid "Continue watching"
+msgstr ""
+
+msgctxt "#35099"
+msgid "My list"
+msgstr ""
+
+msgctxt "#35201"
+msgid "Channels"
+msgstr ""
+
+msgctxt "#35206"
+msgid "Band: videos"
+msgstr ""
+
+msgctxt "#35208"
+msgid "Use an alternative guide for channels without a schedule"
+msgstr ""
+
+msgctxt "#35209"
+msgid "Integrate channels with Kodi TV mode"
+msgstr ""
+
+msgctxt "#35210"
+msgid "Update channels and guide automatically"
+msgstr ""
+
+msgctxt "#35211"
+msgid "Kodi TV mode"
+msgstr ""
+
+msgctxt "#35212"
+msgid "Pluto TV"
+msgstr ""
+
+msgctxt "#35213"
+msgid "Live channels"
+msgstr ""
+
+msgctxt "#35215"
+msgid "Search Pluto TV"
+msgstr ""
+
+msgctxt "#35216"
+msgid "All channels"
+msgstr ""
+
+msgctxt "#35217"
+msgid "Season"
+msgstr ""
+
+msgctxt "#35219"
+msgid "Include Pluto TV in Kodi TV mode"
+msgstr ""
+
+msgctxt "#35225"
+msgid "Restore all groups and channels"
+msgstr ""
+
+msgctxt "#35227"
+msgid "Show movies and series"
+msgstr ""
+
+msgctxt "#35228"
+msgid "List layout"
+msgstr ""
+
+msgctxt "#35229"
+msgid "Folders by group"
+msgstr ""
+
+msgctxt "#35230"
+msgid "Single list"
+msgstr ""
+
+msgctxt "#35231"
+msgid "Channel order"
+msgstr ""
+
+msgctxt "#35232"
+msgid "Alphabetical"
+msgstr ""
+
+msgctxt "#35233"
+msgid "Pluto TV order"
+msgstr ""
+
+msgctxt "#35234"
+msgid "First channel number"
+msgstr ""
+
+msgctxt "#35235"
+msgid "Use a single channel group"
+msgstr ""
+
+msgctxt "#35236"
+msgid "Accounts"
+msgstr ""
+
+msgctxt "#35237"
+msgid "Channels and region"
+msgstr ""
+
+msgctxt "#35238"
+msgid "Search Globoplay"
+msgstr ""
+
+msgctxt "#35239"
+msgid "Advanced"
+msgstr ""
+
+msgctxt "#35240"
+msgid "Alternative sign-in methods"
+msgstr ""
+
+msgctxt "#35241"
+msgid "Legacy options"
+msgstr ""
+
+msgctxt "#35243"
+msgid "Sign in with a code (QR code)"
+msgstr ""
+
+msgctxt "#35244"
+msgid "Sign out"
+msgstr ""
+
+msgctxt "#35245"
+msgid "Select profile"
+msgstr ""
+
+msgctxt "#35246"
+msgid "Other methods"
+msgstr ""
+
+msgctxt "#35247"
+msgid "Region (Globo, Record and Band)"
+msgstr ""
+
+msgctxt "#35248"
+msgid "Select states"
+msgstr ""
+
+msgctxt "#35249"
+msgid "Select stations"
+msgstr ""
+
+msgctxt "#35250"
+msgid "Restore the default region"
+msgstr ""
+
+msgctxt "#35251"
+msgid "Services"
+msgstr ""
+
+msgctxt "#35252"
+msgid "Globo subscription channels (sportv, Telecine and others)"
+msgstr ""
+
+msgctxt "#35253"
+msgid "Live channel list"
+msgstr ""
+
+msgctxt "#35254"
+msgid "Select channel groups"
+msgstr ""
+
+msgctxt "#35255"
+msgid "Select channels by group"
+msgstr ""
+
+msgctxt "#35256"
+msgid "Movies and series"
+msgstr ""
+
+msgctxt "#35257"
+msgid "Pluto TV"
+msgstr ""
+
+msgctxt "#35258"
+msgid "Video"
+msgstr ""
+
+msgctxt "#35259"
+msgid "History"
+msgstr ""
+
+msgctxt "#35260"
+msgid "Globoplay catalog country"
+msgstr ""
+
+msgctxt "#35261"
+msgid "Globo sign-in method"
+msgstr ""
+
+msgctxt "#35262"
+msgid "Player"
+msgstr ""
+
+msgctxt "#35263"
+msgid "Network"
+msgstr ""
+
+msgctxt "#35264"
+msgid "Custom HLS address (.m3u8)"
+msgstr ""
+
+msgctxt "#35265"
+msgid "Session token"
+msgstr ""
+
+msgctxt "#35266"
+msgid "NoADS"
+msgstr ""
+
+msgctxt "#35267"
+msgid "Blocking"
+msgstr ""
+
+msgctxt "#35268"
+msgid "Blocked content"
+msgstr ""
+
+msgctxt "#35269"
+msgid "Off"
+msgstr ""
+
+msgctxt "#35270"
+msgid "Additional block list"
+msgstr ""
+
+msgctxt "#35271"
+msgid "Enter the list address"
+msgstr ""
+
+msgctxt "#35272"
+msgid "Update now"
+msgstr ""
+
+msgctxt "#35273"
+msgid "Remove list"
+msgstr ""
+
+msgctxt "#35274"
+msgid "{0} active rules"
+msgstr ""
+
+msgctxt "#35275"
+msgid "The list could not be used."
+msgstr ""
+
+msgctxt "#35276"
+msgid "The address did not respond. Check it and try again."
+msgstr ""
+
+msgctxt "#35277"
+msgid "List removed"
+msgstr ""
+
+msgctxt "#35278"
+msgid "List address (HTTPS)"
+msgstr ""
+
+msgctxt "#35279"
+msgid "The address must start with https://"
+msgstr ""
+
+msgctxt "#35280"
+msgid "Advertisements"
+msgstr ""
+
+msgctxt "#35281"
+msgid "Trackers"
+msgstr ""
+
+msgctxt "#35282"
+msgid "Advertisements and trackers"
+msgstr ""
+
+msgctxt "#35283"
+msgid "HBO Max"
+msgstr ""
+
+msgctxt "#35284"
+msgid "Limit to basic quality"
+msgstr ""
+
+msgctxt "#35285"
+msgid "Search HBO Max"
+msgstr ""
+
+msgctxt "#35286"
+msgid "My stuff"
+msgstr ""
+
+msgctxt "#35287"
+msgid "Highlights"
+msgstr ""
+
+msgctxt "#35289"
+msgid "No episodes available"
+msgstr ""
+
+msgctxt "#35290"
+msgid "Channels from other countries"
+msgstr ""
+
+msgctxt "#35291"
+msgid "My channels"
+msgstr ""
+
+msgctxt "#35292"
+msgid "Add to My channels"
+msgstr ""
+
+msgctxt "#35293"
+msgid "Remove from My channels"
+msgstr ""
+
+msgctxt "#35295"
+msgid "Move to the top"
+msgstr ""
+
+msgctxt "#35300"
+msgid "{0}: account connected"
+msgstr ""
+
+msgctxt "#35301"
+msgid "{0}: account disconnected"
+msgstr ""
+
+msgctxt "#35302"
+msgid "Sign out of {0} on this device?"
+msgstr ""
+
+msgctxt "#35303"
+msgid "{0}: sign-in was not completed. Try again."
+msgstr ""
+
+msgctxt "#35304"
+msgid "{0}: a code could not be obtained. Wait one minute and try again."
+msgstr ""
+
+msgctxt "#35305"
+msgid "Sign in: {0}"
+msgstr ""
+
+msgctxt "#35306"
+msgid "1. Scan the QR code with a phone camera"
+msgstr ""
+
+msgctxt "#35307"
+msgid "or go to {0}"
+msgstr ""
+
+msgctxt "#35308"
+msgid "2. Sign in to your account and enter this code:"
+msgstr ""
+
+msgctxt "#35309"
+msgid "Waiting for confirmation ({0})"
+msgstr ""
+
+msgctxt "#35310"
+msgid "Cancel"
+msgstr ""
+
+msgctxt "#35311"
+msgid "{0}: the service did not respond. Try again shortly."
+msgstr ""
+
+msgctxt "#35312"
+msgid "{0}: stream unavailable{1}. Try again later."
+msgstr ""
+
+msgctxt "#35313"
+msgid "no response"
+msgstr ""
+
+msgctxt "#35314"
+msgid "invalid response"
+msgstr ""
+
+msgctxt "#35315"
+msgid "{0}: the file has no cookies for this service"
+msgstr ""
+
+msgctxt "#35316"
+msgid "{0}: {1} cookies imported"
+msgstr ""
+
+msgctxt "#35317"
+msgid "{0}: send cookie from a phone or computer"
+msgstr ""
+
+msgctxt "#35318"
+msgid "{0}: import cookies.txt"
+msgstr ""
+
+msgctxt "#35319"
+msgid "{0}: enter GLBID token"
+msgstr ""
+
+msgctxt "#35320"
+msgid "{0}: the videos could not be loaded. Try again later."
+msgstr ""
+
+msgctxt "#35321"
+msgid "{0}: the video could not be played."
+msgstr ""
+
+msgctxt "#35322"
+msgid "{0}: no compatible format was found for this video."
+msgstr ""
+
+msgctxt "#35323"
+msgid "video not found"
+msgstr ""
+
+msgctxt "#35324"
+msgid "{0}: no live broadcast in progress."
+msgstr ""
+
+msgctxt "#35325"
+msgid "This channel is broadcast on YouTube. Install the YouTube add-on from the official Kodi repository (Add-ons > Install from repository > Video add-ons)."
+msgstr ""
+
+msgctxt "#35326"
+msgid "Protected content requires the Widevine module, which is not installed.\nInstall the InputStream Helper add-on from the official Kodi repository to obtain it."
+msgstr ""
+
+msgctxt "#35327"
+msgid "{0}\nThe protection used by this content is not supported by Kodi. Watch it on the website or in the official app."
+msgstr ""
+
+msgctxt "#35328"
+msgid "Password sign-in is no longer supported by Globo. Use Sign in with a code."
+msgstr ""
+
+msgctxt "#35330"
+msgid "Who is watching?"
+msgstr ""
+
+msgctxt "#35331"
+msgid "Profile PIN"
+msgstr ""
+
+msgctxt "#35332"
+msgid "{0} (PIN required)"
+msgstr ""
+
+msgctxt "#35333"
+msgid "No account connected.\nSign in now with a code?"
+msgstr ""
+
+msgctxt "#35334"
+msgid "Playback requires a connected account.\nSign in now with a code?"
+msgstr ""
+
+msgctxt "#35335"
+msgid "The session has expired. Sign in again."
+msgstr ""
+
+msgctxt "#35336"
+msgid "The subscription does not include this content."
+msgstr ""
+
+msgctxt "#35337"
+msgid "The service refused the request.\n{0}"
+msgstr ""
+
+msgctxt "#35340"
+msgid "{0}: channels unavailable for this country. Try again later."
+msgstr ""
+
+msgctxt "#35341"
+msgid "{0}: {1} channels in {2} groups"
+msgstr ""
+
+msgctxt "#35342"
+msgid "Select at least one group.\nTo hide Pluto TV, turn it off in Channels and region."
+msgstr ""
+
+msgctxt "#35343"
+msgid "Show all groups and channels again?"
+msgstr ""
+
+msgctxt "#35344"
+msgid "{0} ({1} of {2})"
+msgstr ""
+
+msgctxt "#35345"
+msgid "Other"
+msgstr ""
+
+msgctxt "#35350"
+msgid "{0}: added to My channels"
+msgstr ""
+
+msgctxt "#35351"
+msgid "{0}: removed from My channels"
+msgstr ""
+
+msgctxt "#35352"
+msgid "The list exceeds the maximum size."
+msgstr ""
+
+msgctxt "#35353"
+msgid "The list has no rules that apply to video."
+msgstr ""
+
+msgctxt "#35360"
+msgid "connected until {0}"
+msgstr ""
+
+msgctxt "#35361"
+msgid "connected"
+msgstr ""
+
+msgctxt "#35362"
+msgid "not connected"
+msgstr ""
+
+msgctxt "#35363"
+msgid "session expired"
+msgstr ""
+
+msgctxt "#35364"
+msgid "no response from the service"
+msgstr ""
+
+msgctxt "#35365"
+msgid "Account: {0}\nProfile: {1}"
+msgstr ""
+
+msgctxt "#35366"
+msgid "none"
+msgstr ""
+
+msgctxt "#35367"
+msgid "The service did not respond. The session is still stored.\nTry again shortly."
+msgstr ""
+
+msgctxt "#35368"
+msgid "Account: {0}.\nSign in now with a code?"
+msgstr ""
+
+msgctxt "#35369"
+msgid "The cookies were read, but the account was not connected ({0}).\nUse Sign in with a code."
+msgstr ""
+
+msgctxt "#35370"
+msgid "{0} - Account: {1}. Use Sign in with a code."
+msgstr ""
+
+msgctxt "#35371"
+msgid "Profile {0}"
+msgstr ""
+
+msgctxt "#35372"
+msgid "Kids"
+msgstr ""
+
+msgctxt "#35373"
+msgid "Adult"
+msgstr ""
+
+msgctxt "#35374"
+msgid "{0} (current)"
+msgstr ""
+
+msgctxt "#35375"
+msgid "{0}: profile changed to {1}"
+msgstr ""
+
+msgctxt "#35376"
+msgid "Account: {0}"
+msgstr ""
+
+msgctxt "#35380"
+msgid "Checks the +SBT account and shows when the session expires."
+msgstr ""
+
+msgctxt "#35381"
+msgid "Sign in at {0} from a phone or computer. The account enables Continue watching and My list."
+msgstr ""
+
+msgctxt "#35382"
+msgid "Selects the profile used by Continue watching and My list."
+msgstr ""
+
+msgctxt "#35383"
+msgid "Resumes titles started in the current profile."
+msgstr ""
+
+msgctxt "#35384"
+msgid "Titles saved in the current profile."
+msgstr ""
+
+msgctxt "#35385"
+msgid "SBT live channels. No account required."
+msgstr ""
+
+msgctxt "#35386"
+msgid "Searches soap operas, series, shows, movies and cartoons."
+msgstr ""
+
+msgctxt "#35387"
+msgid "The 10 most watched titles on +SBT."
+msgstr ""
+
+msgctxt "#35388"
+msgid "Titles in {0}."
+msgstr ""
+
+msgctxt "#35389"
+msgid "Children's catalog and cartoons."
+msgstr ""
+
+msgctxt "#35390"
+msgid "The 10 most watched children's titles on +SBT."
+msgstr ""
+
+msgctxt "#35400"
+msgid "Stations: {0}"
+msgstr ""
+
+msgctxt "#35401"
+msgid "The latitude and longitude set in Advanced take precedence over this selection.\nClear both to use the selected stations."
+msgstr ""
+
+msgctxt "#35402"
+msgid "Select at least one station."
+msgstr ""
+
+msgctxt "#35403"
+msgid "Select at least one station.\nTo hide {0}, turn it off in Channels and region."
+msgstr ""
+
+msgctxt "#35404"
+msgid "Select at least one state."
+msgstr ""
+
+msgctxt "#35405"
+msgid "Cities"
+msgstr ""
+
+msgctxt "#35406"
+msgid "State capitals only"
+msgstr ""
+
+msgctxt "#35407"
+msgid "State capitals and other cities"
+msgstr ""
+
+msgctxt "#35408"
+msgid "Restore Globo São Paulo and all Record and Band stations?"
+msgstr ""
+
+msgctxt "#35409"
+msgid "State capital"
+msgstr ""
+
+msgctxt "#35410"
+msgid "Other city"
+msgstr ""
+
+msgctxt "#35411"
+msgid "Install the PVR IPTV Simple Client add-on from the Kodi repository and try again."
+msgstr ""
+
+msgctxt "#35412"
+msgid "Creating the channel list and guide"
+msgstr ""
+
+msgctxt "#35413"
+msgid "Configuring IPTV Simple Client"
+msgstr ""
+
+msgctxt "#35414"
+msgid "{0} channels available. Open TV from the Kodi home screen."
+msgstr ""
+
+msgctxt "#35415"
+msgid "The channels could not be loaded. Check the connection and try again."
+msgstr ""
+
+msgctxt "#35420"
+msgid "Connect Globo account"
+msgstr ""
+
+msgctxt "#35421"
+msgid "Scan the QR code with a phone on the same network:"
+msgstr ""
+
+msgctxt "#35422"
+msgid "Enter the value of the GLBID cookie or upload the cookies.txt file exported from globoplay.globo.com."
+msgstr ""
+
+msgctxt "#35423"
+msgid "cookies.txt file (optional)"
+msgstr ""
+
+msgctxt "#35424"
+msgid "Connect"
+msgstr ""
+
+msgctxt "#35425"
+msgid "Invalid session. Scan the QR code again."
+msgstr ""
+
+msgctxt "#35426"
+msgid "The submitted data could not be read."
+msgstr ""
+
+msgctxt "#35427"
+msgid "No GLBID token found in the submitted data."
+msgstr ""
+
+msgctxt "#35428"
+msgid "Account connected. This page can be closed."
+msgstr ""
+
+msgctxt "#35429"
+msgid "Now: {0} ({1})"
+msgstr ""
+
+msgctxt "#35430"
+msgid "Next: {0} ({1})"
+msgstr ""
+
+msgctxt "#35431"
+msgid "since {0}"
+msgstr ""
+
+msgctxt "#35432"
+msgid "Episode {0}"
+msgstr ""
+
+msgctxt "#35433"
+msgid "RecordPlus live channel."
+msgstr ""
+
+msgctxt "#35450"
+msgid "Germany"
+msgstr ""
+
+msgctxt "#35451"
+msgid "Argentina"
+msgstr ""
+
+msgctxt "#35452"
+msgid "Canada"
+msgstr ""
+
+msgctxt "#35453"
+msgid "Chile"
+msgstr ""
+
+msgctxt "#35454"
+msgid "Denmark"
+msgstr ""
+
+msgctxt "#35455"
+msgid "Spain"
+msgstr ""
+
+msgctxt "#35456"
+msgid "France"
+msgstr ""
+
+msgctxt "#35457"
+msgid "Italy"
+msgstr ""
+
+msgctxt "#35458"
+msgid "Mexico"
+msgstr ""
+
+msgctxt "#35459"
+msgid "Norway"
+msgstr ""
+
+msgctxt "#35460"
+msgid "United Kingdom"
+msgstr ""
+
+msgctxt "#35461"
+msgid "Sweden"
+msgstr ""
+
+msgctxt "#35470"
+msgid "TV Brasil, TV Câmara and other channels"
+msgstr ""
+
+msgctxt "#35471"
+msgid "Radios"
+msgstr ""
+
+msgctxt "#35472"
+msgid "Include radios in the Radio section of Kodi"
+msgstr ""
