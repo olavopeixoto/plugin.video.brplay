@@ -4,7 +4,9 @@ Add-on para o Kodi que reúne canais brasileiros ao vivo e vídeos sob demanda e
 
 > [!IMPORTANT]
 > - **Este projeto não hospeda nenhuma mídia.** O add-on apenas abre as transmissões disponibilizadas pelos próprios serviços.
-> - **Este projeto não tem nenhuma relação com pirataria.** Para acessar conteúdo por assinatura, é preciso conectar a sua própria conta e ter um plano ativo no serviço correspondente.
+> - **Este projeto não tem nenhuma relação com pirataria.**
+> - **TV e rádio gratuitas:** as fontes abertas são gratuitas e disponibilizadas legalmente na internet.
+> - **Conteúdo por assinatura:** as demais fontes exigem que você conecte a sua própria conta, com assinatura ativa no serviço correspondente.
 > - **Este projeto não tem fins lucrativos** e não recebe nenhum financiamento.
 > - O add-on não é oficial e não tem vínculo com os serviços acessados.
 
